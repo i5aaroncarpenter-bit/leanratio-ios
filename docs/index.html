@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeanRatio — Support</title>
+  <meta name="description" content="LeanRatio is an offline iPhone app for protein purity and macro tracking. Support and overview.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: #122017;
+      --muted: #4d5c55;
+      --line: #d7e3dc;
+      --card: #ffffff;
+      --canvas: #f3f7f4;
+      --emerald: #0e8a5f;
+      --deep: #0e1726;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e7f3ec;
+        --muted: #b7c7be;
+        --line: #24352d;
+        --card: #121c18;
+        --canvas: #0b1210;
+        --emerald: #3ddc97;
+        --deep: #07110e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    a { color: var(--emerald); }
+    header {
+      background: linear-gradient(160deg, var(--deep), #0c3b30 70%);
+      color: #f4fff9;
+      padding: 48px 20px 40px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .mark { display: flex; align-items: center; gap: 14px; }
+    .ring {
+      width: 54px; height: 54px; border-radius: 50%;
+      border: 6px solid #3ee6a0;
+      box-shadow: inset 0 0 0 8px rgba(255,255,255,0.08);
+    }
+    h1 { font-size: 2rem; margin: 14px 0 6px; letter-spacing: -0.03em; }
+    header p { margin: 0; color: #d5efe4; max-width: 38rem; }
+    main { padding: 28px 20px 64px; }
+    .grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+    @media (min-width: 680px) { .grid { grid-template-columns: 1fr 1fr; } }
+    article, .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 18px 8px;
+    }
+    h2 { font-size: 1.05rem; margin: 0 0 8px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.1rem; }
+    footer { padding: 0 20px 40px; color: var(--muted); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="mark"><div class="ring" aria-hidden="true"></div><strong>LeanRatio</strong></div>
+      <h1>Protein purity, on your iPhone.</h1>
+      <p>Score a label, log the day, and compare two foods. LeanRatio stays on the device. There is no account and no network connection.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="grid">
+      <article>
+        <h2>Score</h2>
+        <p>Enter calories and macros. Protein purity is protein calories divided by total calories. The clean grade runs from D up to A+.</p>
+      </article>
+      <article>
+        <h2>Today</h2>
+        <p>A protein goal ring, sugar and fat guardrails, the foods you logged, and a 7-day chart. The goal starts at 180 g and can be changed in Settings.</p>
+      </article>
+      <article>
+        <h2>Compare</h2>
+        <p>Put two foods side by side. Higher protein purity wins. Ties fall through to protein per 100 kcal, then lower sugar, then lower fat.</p>
+      </article>
+      <article>
+        <h2>Library</h2>
+        <p>A built-in catalog of high-protein foods, plus anything you save. Search, filter by category, and sort by purity, protein per 100 kcal, or sugar.</p>
+      </article>
+    </div>
+    <div class="panel" style="margin-top: 12px;">
+      <h2>Support</h2>
+      <p>Questions about the app, a food entry, or a score? Email <a href="mailto:carpenter_family@mac.com">carpenter_family@mac.com</a>.</p>
+      <p>Read the <a href="privacy.html">privacy policy</a>. LeanRatio does not collect personal data.</p>
+    </div>
+  </main>
+  <footer class="wrap">LeanRatio for iPhone. Version 1.0.</footer>
+</body>
+</html>

@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06FB7513D21F03D74BE2FF2D /* CompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC1B1F9E5C3ED3DA9EF487F6 /* CompareView.swift */; };
+		0BD024B9664464F82F4917BE /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F61C129263A1CFA4D81AB21 /* Persistence.swift */; };
+		0D03FB4FFE7C97D1A1E31FDE /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898D68BFE2B4A473DFD53FE0 /* Components.swift */; };
+		2A6D067E36C7551247460261 /* NutritionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A968C1CBC021BC138389E569 /* NutritionTests.swift */; };
+		391B0D9C4DFB766F49D996C9 /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EAA0AE2DC306962A473E9ED /* Format.swift */; };
+		4524A849F5DC1E9828DF72DB /* ScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD940E772E3F0AA5EC961F6 /* ScoreView.swift */; };
+		5886BCE9D20059E359F451EF /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1ACCC136728C287A608CBF /* LibraryView.swift */; };
+		5DC86F81713BF2B2BA3C990F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0BA265D0F56775082B7D4D8 /* Theme.swift */; };
+		64342247564302521ED36F59 /* SessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C06678A02BAEB94A4C47FB32 /* SessionState.swift */; };
+		73D64C63A16BAF66A6A2C278 /* LeanRatioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7C6A0BBCA8DA95A11D04B1 /* LeanRatioApp.swift */; };
+		74F5059701F245801D66D7B3 /* DemoSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D133B8328149E155D14571 /* DemoSeeder.swift */; };
+		7A3F5EA2F9A3577B9BEF514B /* FoodModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DDC5417E60D51B0F8B04173 /* FoodModels.swift */; };
+		7C8A6793D2965F7F15B0C547 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3BDA6320BB2B234FC5297F55 /* PrivacyInfo.xcprivacy */; };
+		87C1A8A9453FE6C1836DF7A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87A33A962674F38E0C273E7E /* Assets.xcassets */; };
+		8C282D85E8AF07E0E4E8A3F4 /* LaunchConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCA5A7ADB21C111D5B3ADB5 /* LaunchConfig.swift */; };
+		8EA438BFE7312BFBA9672D08 /* BuiltInFoods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EC5321E14723C144787A934 /* BuiltInFoods.swift */; };
+		A18FD18DAC144FC403E21B3C /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8828717440497ACBE35426E /* TodayView.swift */; };
+		AD00C66D3237B62247EDCE05 /* NutritionMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C22C06356CA159BEE039EA2 /* NutritionMath.swift */; };
+		D4ECFE664420D77E87256B2D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6BFEB1996F81C6B392D16E /* RootTabView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9FF39E0FBF2F6FB0657F6538 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2C62F0B03003A1AA6B4CB357 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 651A86389AC02B290339D186;
+			remoteInfo = LeanRatio;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2DDC5417E60D51B0F8B04173 /* FoodModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodModels.swift; sourceTree = "<group>"; };
+		2F61C129263A1CFA4D81AB21 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		3BDA6320BB2B234FC5297F55 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3EC5321E14723C144787A934 /* BuiltInFoods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuiltInFoods.swift; sourceTree = "<group>"; };
+		3F6BFEB1996F81C6B392D16E /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		4C1ACCC136728C287A608CBF /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		4C22C06356CA159BEE039EA2 /* NutritionMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionMath.swift; sourceTree = "<group>"; };
+		52D133B8328149E155D14571 /* DemoSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoSeeder.swift; sourceTree = "<group>"; };
+		5C7C6A0BBCA8DA95A11D04B1 /* LeanRatioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeanRatioApp.swift; sourceTree = "<group>"; };
+		6EAA0AE2DC306962A473E9ED /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		87A33A962674F38E0C273E7E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		898D68BFE2B4A473DFD53FE0 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A968C1CBC021BC138389E569 /* NutritionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionTests.swift; sourceTree = "<group>"; };
+		AFD940E772E3F0AA5EC961F6 /* ScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreView.swift; sourceTree = "<group>"; };
+		C06678A02BAEB94A4C47FB32 /* SessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionState.swift; sourceTree = "<group>"; };
+		C0BA265D0F56775082B7D4D8 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DBE51696E6A65E12504AC3B1 /* LeanRatioTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LeanRatioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFCA5A7ADB21C111D5B3ADB5 /* LaunchConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchConfig.swift; sourceTree = "<group>"; };
+		E8828717440497ACBE35426E /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		EC1B1F9E5C3ED3DA9EF487F6 /* CompareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareView.swift; sourceTree = "<group>"; };
+		FE7317AB786606FBC6439162 /* LeanRatio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeanRatio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		12DB5D97E25A773C5AFC7C98 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EC1B1F9E5C3ED3DA9EF487F6 /* CompareView.swift */,
+				898D68BFE2B4A473DFD53FE0 /* Components.swift */,
+				4C1ACCC136728C287A608CBF /* LibraryView.swift */,
+				3F6BFEB1996F81C6B392D16E /* RootTabView.swift */,
+				AFD940E772E3F0AA5EC961F6 /* ScoreView.swift */,
+				E8828717440497ACBE35426E /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6138C65CFA0A67BA2D63AEB8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE7317AB786606FBC6439162 /* LeanRatio.app */,
+				DBE51696E6A65E12504AC3B1 /* LeanRatioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		78478D77362473D3126A77D2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3EC5321E14723C144787A934 /* BuiltInFoods.swift */,
+				52D133B8328149E155D14571 /* DemoSeeder.swift */,
+				2DDC5417E60D51B0F8B04173 /* FoodModels.swift */,
+				4C22C06356CA159BEE039EA2 /* NutritionMath.swift */,
+				2F61C129263A1CFA4D81AB21 /* Persistence.swift */,
+				C06678A02BAEB94A4C47FB32 /* SessionState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7ED8A50691D3DDA0137BE292 = {
+			isa = PBXGroup;
+			children = (
+				90D3CBF7234F4D9DD0BECD10 /* LeanRatio */,
+				96F4F4885453AA4569C4C14B /* LeanRatioTests */,
+				6138C65CFA0A67BA2D63AEB8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		90D3CBF7234F4D9DD0BECD10 /* LeanRatio */ = {
+			isa = PBXGroup;
+			children = (
+				78478D77362473D3126A77D2 /* Models */,
+				E8C183A32FF0D1E10606DC67 /* Support */,
+				12DB5D97E25A773C5AFC7C98 /* Views */,
+				87A33A962674F38E0C273E7E /* Assets.xcassets */,
+				5C7C6A0BBCA8DA95A11D04B1 /* LeanRatioApp.swift */,
+				3BDA6320BB2B234FC5297F55 /* PrivacyInfo.xcprivacy */,
+			);
+			path = LeanRatio;
+			sourceTree = "<group>";
+		};
+		96F4F4885453AA4569C4C14B /* LeanRatioTests */ = {
+			isa = PBXGroup;
+			children = (
+				A968C1CBC021BC138389E569 /* NutritionTests.swift */,
+			);
+			path = LeanRatioTests;
+			sourceTree = "<group>";
+		};
+		E8C183A32FF0D1E10606DC67 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				6EAA0AE2DC306962A473E9ED /* Format.swift */,
+				DFCA5A7ADB21C111D5B3ADB5 /* LaunchConfig.swift */,
+				C0BA265D0F56775082B7D4D8 /* Theme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		651A86389AC02B290339D186 /* LeanRatio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3DBBE61AD07D900B915C550 /* Build configuration list for PBXNativeTarget "LeanRatio" */;
+			buildPhases = (
+				0C351847CA796642359836E1 /* Sources */,
+				CBF3C22A0026A7F2DBE59C80 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeanRatio;
+			packageProductDependencies = (
+			);
+			productName = LeanRatio;
+			productReference = FE7317AB786606FBC6439162 /* LeanRatio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		713DCA17CC06E3FF141023B8 /* LeanRatioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6DFF05E84D0AA9ACD947636 /* Build configuration list for PBXNativeTarget "LeanRatioTests" */;
+			buildPhases = (
+				D3DAB8B96F7A872909A34DED /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				27FBF29973A20CE1CCC8C1FE /* PBXTargetDependency */,
+			);
+			name = LeanRatioTests;
+			packageProductDependencies = (
+			);
+			productName = LeanRatioTests;
+			productReference = DBE51696E6A65E12504AC3B1 /* LeanRatioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2C62F0B03003A1AA6B4CB357 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					651A86389AC02B290339D186 = {
+						DevelopmentTeam = VG92ASP8W3;
+						ProvisioningStyle = Automatic;
+					};
+					713DCA17CC06E3FF141023B8 = {
+						DevelopmentTeam = VG92ASP8W3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 44E101FF3F78FD3DC4837FBB /* Build configuration list for PBXProject "LeanRatio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7ED8A50691D3DDA0137BE292;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6138C65CFA0A67BA2D63AEB8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				651A86389AC02B290339D186 /* LeanRatio */,
+				713DCA17CC06E3FF141023B8 /* LeanRatioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CBF3C22A0026A7F2DBE59C80 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87C1A8A9453FE6C1836DF7A7 /* Assets.xcassets in Resources */,
+				7C8A6793D2965F7F15B0C547 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0C351847CA796642359836E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EA438BFE7312BFBA9672D08 /* BuiltInFoods.swift in Sources */,
+				06FB7513D21F03D74BE2FF2D /* CompareView.swift in Sources */,
+				0D03FB4FFE7C97D1A1E31FDE /* Components.swift in Sources */,
+				74F5059701F245801D66D7B3 /* DemoSeeder.swift in Sources */,
+				7A3F5EA2F9A3577B9BEF514B /* FoodModels.swift in Sources */,
+				391B0D9C4DFB766F49D996C9 /* Format.swift in Sources */,
+				8C282D85E8AF07E0E4E8A3F4 /* LaunchConfig.swift in Sources */,
+				73D64C63A16BAF66A6A2C278 /* LeanRatioApp.swift in Sources */,
+				5886BCE9D20059E359F451EF /* LibraryView.swift in Sources */,
+				AD00C66D3237B62247EDCE05 /* NutritionMath.swift in Sources */,
+				0BD024B9664464F82F4917BE /* Persistence.swift in Sources */,
+				D4ECFE664420D77E87256B2D /* RootTabView.swift in Sources */,
+				4524A849F5DC1E9828DF72DB /* ScoreView.swift in Sources */,
+				64342247564302521ED36F59 /* SessionState.swift in Sources */,
+				5DC86F81713BF2B2BA3C990F /* Theme.swift in Sources */,
+				A18FD18DAC144FC403E21B3C /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3DAB8B96F7A872909A34DED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A6D067E36C7551247460261 /* NutritionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		27FBF29973A20CE1CCC8C1FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 651A86389AC02B290339D186 /* LeanRatio */;
+			targetProxy = 9FF39E0FBF2F6FB0657F6538 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00ECF64255E36E405B8FDC4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aaroncarpenter.leanratio.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeanRatio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LeanRatio";
+			};
+			name = Debug;
+		};
+		5E4FBB6729BA90E40AB98FDA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.aaroncarpenter.leanratio;
+				PRODUCT_NAME = LeanRatio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6CD5048BF6C3D594CCA88CE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LeanRatio;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6D8B5FDCCDF306A79E58E7AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LeanRatio;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7254197B468D9B5F05ED93B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aaroncarpenter.leanratio.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeanRatio.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LeanRatio";
+			};
+			name = Release;
+		};
+		ED29459D52A2AB620DDA39CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VG92ASP8W3;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.aaroncarpenter.leanratio;
+				PRODUCT_NAME = LeanRatio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		44E101FF3F78FD3DC4837FBB /* Build configuration list for PBXProject "LeanRatio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CD5048BF6C3D594CCA88CE4 /* Debug */,
+				6D8B5FDCCDF306A79E58E7AF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B3DBBE61AD07D900B915C550 /* Build configuration list for PBXNativeTarget "LeanRatio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED29459D52A2AB620DDA39CF /* Debug */,
+				5E4FBB6729BA90E40AB98FDA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6DFF05E84D0AA9ACD947636 /* Build configuration list for PBXNativeTarget "LeanRatioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00ECF64255E36E405B8FDC4C /* Debug */,
+				7254197B468D9B5F05ED93B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2C62F0B03003A1AA6B4CB357 /* Project object */;
+}
